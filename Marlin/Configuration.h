@@ -88,9 +88,9 @@
 // #define MAKEIT_SKR
 
 // #define MAKEIT2x2
-// #define MAKEIT2x2S
+ #define MAKEIT2x2S
 // #define MAKEIT2x4	
- #define MAKEIT2x4S 
+// #define MAKEIT2x4S 
 
 #define NO_CONFIGURATION_EMBEDDING_WARNING
 
@@ -557,7 +557,7 @@
  *
  */
 #if ANY(MAKEIT2x4S, MAKEIT2x2S) 
-  #define TEMP_SENSOR_0 201
+  #define TEMP_SENSOR_0 21
 #else
   #define TEMP_SENSOR_0 201
   //#define TEMP_SENSOR_0 201 // older MISUMI 201
